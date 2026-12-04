@@ -26,8 +26,6 @@ jobs:
           - toolchain: clang
             version: 20.1.8
           - toolchain: oneapi
-            version: 2024.2.0
-          - toolchain: oneapi
             version: 2025.1.1
           - toolchain: oneapi
             version: 2025.2.0
